@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "Landscape-scale detection of biogenic iron mats in Arctic tundra from UAV multispectral imagery"
+authors:
+  - family-names: "{{Last}}"
+    given-names: "{{First}}"
+  # - add co-authors in order
+version: "1.0.0"
+date-released: "{{YYYY-MM-DD}}"
+license: MIT
+repository-code: "https://github.com/{{owner}}/{{repo}}"
+preferred-citation:
+  type: article
+  title: "A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra"
+  authors:
+    - family-names: "{{Last}}"
+      given-names: "{{First}}"
+  journal: "Ecological Informatics"
+  year: {{year}}
+  doi: "{{DOI}}"
