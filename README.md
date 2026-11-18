@@ -16,7 +16,7 @@ This repository contains the classification and accuracy-assessment pipeline use
 
 We trained a per-pixel Random Forest (RF) classifier is at our primary study site (Site 21A) on spectral, textural (GLCM on the first principal component), and topographic features, and applied the model to map three classes: biogenic iron mats (BIMs), metallic sheen, and background. To obtain an unbiased estimate of RF model generalization, we implemented a **spatial cross-validation framework** to avoid spatial autocorrelation leakage, and the transfer to independent study sites (21B, 19C, 19D) is assessed with **design-based, area-weighted accuracy estimators** following [Olofsson et al. (2014).](https://www.sciencedirect.com/science/article/pii/S0034425714000704?via=ihub)
 
-Key methodological elements:
+**Key methodological elements:**
 - Spatial block cross-validation (K-Means clustering of 10 m blocks into spatially contiguous folds).
 - Independent expert validation and uncertainty estimation using binomial standard errors. 
 - Multi-site, cross-year, cross-resolution transferability assessment.
