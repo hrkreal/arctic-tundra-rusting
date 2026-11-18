@@ -49,7 +49,7 @@ We trained a per-pixel Random Forest (RF) classifier is at our primary study sit
 └── figures/                            # generated figures
 ```
 
-> **Large raster data are not stored in this repository.** Orthomosaics, DEMs, and derived feature rasters are archived at the Arctic Data Center (see **Data availability**). Only lightweight reference data and code are in this repo.
+Original Orthomosaics and DEMs are archived at the Arctic Data Center (see **Data availability**). Only model analysis data, lightweight reference data, and code are stored in this repository.
 
 ---
 
