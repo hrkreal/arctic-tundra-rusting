@@ -1,4 +1,4 @@
-# Landscape-scale detection of biogenic iron mats in Arctic tundra from UAV multispectral imagery
+# A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra
 
 Code and reference data for the manuscript:
 
