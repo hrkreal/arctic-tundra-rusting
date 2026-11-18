@@ -27,7 +27,7 @@ We trained a per-pixel Random Forest (RF) classifier is at our primary study sit
 ## Repository structure
 
 ```
-.
+
 ├── README.md
 ├── LICENSE
 ├── CITATION.cff
