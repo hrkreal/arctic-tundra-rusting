@@ -1,6 +1,6 @@
 # A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra
 
-This repository contains the code and data used to generate the results presented in the manuscript: **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**
+This repository contains the code and data used to generate the results presented in the manuscript: **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**.
 
 <!--
 > **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**
@@ -14,7 +14,7 @@ This repository contains the classification and accuracy-assessment pipeline use
 -->
 ## Overview
 
-A per-pixel Random Forest (RF) classifier is trained at a primary site (21A) on 17 spectral, textural (GLCM on the first principal component), and topographic features, and applied to map three classes: biogenic iron mats, metallic sheen, and background. Model skill is evaluated with **spatial (blocked) cross-validation** to avoid spatial autocorrelation leakage, and transfer to independent sites (21B, 19C, 19D) is assessed with **design-based, area-weighted accuracy estimators** following Olofsson et al. (2014).
+We trained a per-pixel Random Forest (RF) classifier is at our primary study site (Site 21A) on spectral, textural (GLCM on the first principal component), and topographic features, and applied the model to map three classes: biogenic iron mats (BIMs), metallic sheen, and background. To obtain an unbiased estimate of RF model generalization, we implemented a **spatial cross-validation framework** to avoid spatial autocorrelation leakage, and the transfer to independent study sites (21B, 19C, 19D) is assessed with **design-based, area-weighted accuracy estimators** following [Olofsson et al. (2014).](https://www.sciencedirect.com/science/article/pii/S0034425714000704?via=ihub)
 
 Key methodological elements:
 - Spatial block cross-validation (KMeans clustering of 10 m blocks into spatially contiguous folds).
