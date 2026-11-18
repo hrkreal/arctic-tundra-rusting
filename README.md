@@ -27,7 +27,7 @@ We trained a per-pixel Random Forest (RF) classifier is at our primary study sit
 ## Repository structure
 
 ```
-
+.
 ├── README.md
 ├── LICENSE
 ├── CITATION.cff
@@ -57,8 +57,8 @@ Original Orthomosaics and DEMs are archived at the Arctic Data Center (see **Dat
 
 | Dataset | Repository | Identifier |
 |---|---|---|
-| UAV multispectral orthomosaics & DEMs (Sites 21A, 21B, 19C, 19D) | Arctic Data Center | {{DOI — e.g., doi:10.18739/XXXXXXX}} |
-| Derived feature rasters (indices, GLCM, topographic) | Arctic Data Center | {{DOI or "available on request / same package"}} |
+| UAV multispectral orthomosaics & DEMs (Sites 21A, 21B, 19C, 19D) | Arctic Data Center | {{DOI — e.g., doi:10.18739/XXXXXXX}} |--->
+<---!| Derived feature rasters (indices, GLCM, topographic) | Arctic Data Center | {{DOI or "available on request / same package"}} |
 | 16S rRNA gene sequences (microbial community) | {{NCBI SRA / BioProject}} | {{Accession — e.g., PRJNAXXXXXX}} |
 | Reference (validation) points | This repository | `data/validation/` |
 | Analysis code | This repository {{+ Zenodo archive DOI}} | {{Zenodo DOI}} |
@@ -90,13 +90,10 @@ Exact versions used for the published results are pinned in `requirements.txt`; 
 ## Usage
 
 1. **Obtain the data.** Download rasters from the Arctic Data Center (see above) and note the local path.
-2. **Set `DATA_DIR`** at the top of each notebook to that path.
+2. **Set `DATA_DIR`** within each notebook to that path.
 3. **Run the notebooks in order:**
-   - `01_spatial_cv_rf.ipynb` — builds the feature stack, performs spatial block cross-validation and hyperparameter tuning, trains and saves the final model, and produces feature-importance plots.
-   - `02_model_transfer.ipynb` — applies the trained model to the transfer sites, writes classified and class-probability rasters, and supports probability thresholding.
-   - `03_accuracy_assessment.ipynb` — computes area-weighted accuracy and area estimates with standard errors from the reference points, and reproduces the accuracy tables.
-
-The stand-alone estimators in `scripts/olofsson_area_weighted.py` can be called directly on any confusion matrix plus per-class mapped areas.
+   - `01_spatial_cv_rf_site21A.ipynb` — builds the feature stack, performs spatial block cross-validation and hyperparameter tuning, trains and saves the final model, and produces feature-importance plots, and final predicted model output for Site 21A.
+   - `02_spatial_cv_rf_transfer_sites.ipynb` — run individually to apply the trained model to the each transfer site and produce final predicted maps.
 
 ---
 
