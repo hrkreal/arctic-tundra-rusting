@@ -57,8 +57,8 @@ Original Orthomosaics and DEMs are archived at the Arctic Data Center (see **Dat
 
 | Dataset | Repository | Identifier |
 |---|---|---|
-| UAV multispectral orthomosaics & DEMs (Sites 21A, 21B, 19C, 19D) | Arctic Data Center | {{DOI — e.g., doi:10.18739/XXXXXXX}} |--->
-<---!| Derived feature rasters (indices, GLCM, topographic) | Arctic Data Center | {{DOI or "available on request / same package"}} |
+| UAV multispectral orthomosaics & DEMs (Sites 21A, 21B, 19C, 19D) | Arctic Data Center | {{DOI — e.g., doi:10.18739/XXXXXXX}} |
+<---!| Derived feature rasters (indices, GLCM, topographic) | Arctic Data Center | {{DOI or "available on request / same package"}} | --->
 | 16S rRNA gene sequences (microbial community) | {{NCBI SRA / BioProject}} | {{Accession — e.g., PRJNAXXXXXX}} |
 | Reference (validation) points | This repository | `data/validation/` |
 | Analysis code | This repository {{+ Zenodo archive DOI}} | {{Zenodo DOI}} |
