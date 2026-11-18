@@ -1,7 +1,8 @@
 # A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra
 
-Code and reference data for the manuscript:
+This repository contains the code and data used to generate the results presented in the manuscript: **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**
 
+<!--
 > **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**
 > *{{Author list — e.g., H. R. K. Real, A. B. Michaud, D. Liu, … }}*
 > *Ecological Informatics* (in review). Manuscript no. ECOINF-D-26-02032.
@@ -10,7 +11,7 @@ Code and reference data for the manuscript:
 This repository contains the classification and accuracy-assessment pipeline used to map biogenic iron mats (BIMs) and metallic sheen from 2 cm unoccupied aerial vehicle (UAV) multispectral imagery near Toolik Field Station, Alaska, together with the reference data and scripts needed to reproduce the reported results.
 
 ---
-
+-->
 ## Overview
 
 A per-pixel Random Forest (RF) classifier is trained at a primary site (21A) on 17 spectral, textural (GLCM on the first principal component), and topographic features, and applied to map three classes: biogenic iron mats, metallic sheen, and background. Model skill is evaluated with **spatial (blocked) cross-validation** to avoid spatial autocorrelation leakage, and transfer to independent sites (21B, 19C, 19D) is assessed with **design-based, area-weighted accuracy estimators** following Olofsson et al. (2014).
