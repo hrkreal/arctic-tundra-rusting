@@ -17,9 +17,10 @@ This repository contains the classification and accuracy-assessment pipeline use
 We trained a per-pixel Random Forest (RF) classifier is at our primary study site (Site 21A) on spectral, textural (GLCM on the first principal component), and topographic features, and applied the model to map three classes: biogenic iron mats (BIMs), metallic sheen, and background. To obtain an unbiased estimate of RF model generalization, we implemented a **spatial cross-validation framework** to avoid spatial autocorrelation leakage, and the transfer to independent study sites (21B, 19C, 19D) is assessed with **design-based, area-weighted accuracy estimators** following [Olofsson et al. (2014).](https://www.sciencedirect.com/science/article/pii/S0034425714000704?via=ihub)
 
 Key methodological elements:
-- Spatial block cross-validation (KMeans clustering of 10 m blocks into spatially contiguous folds).
-- Area-weighted (stratified) accuracy and area estimation with standard errors.
+- Spatial block cross-validation (K-Means clustering of 10 m blocks into spatially contiguous folds).
+- Independent expert validation and uncertainty estimation using binomial standard errors. 
 - Multi-site, cross-year, cross-resolution transferability assessment.
+- Area-adjusted error matrices and associated standard errors.
 
 ---
 
@@ -34,22 +35,21 @@ Key methodological elements:
 ├── environment.yml             # conda environment (recommended for the geospatial stack)
 ├── .gitignore
 ├── notebooks/
-│   ├── 01_spatial_cv_rf.ipynb          # feature stack, spatial CV, tuning, final model
-│   ├── 02_model_transfer.ipynb         # apply model to transfer sites; probability maps & thresholding
-│   └── 03_accuracy_assessment.ipynb    # area-weighted (Olofsson) estimators, tables
+│   ├── 01_spatial_cv_rf_site21A.ipynb          # feature stack, spatial CV, hyperparameter tuning, and final model prediction;
+│   ├── 02_spatial_cv_rf_transfer_sites.ipynb         # apply model to transfer sites;    
 ├── scripts/
 │   └── olofsson_area_weighted.py       # stand-alone area-weighted accuracy/area estimators
 ├── data/
-│   ├── validation/                     # per-site reference points (small; included here)
+│   ├── validation/                     # per-site reference points
 │   │   ├── Site_21B_validation.xlsx
 │   │   ├── Site_19C_validation.xlsx
 │   │   └── Site_19D_validation.xlsx
 │   └── README.md                       # pointers to large raster data (Arctic Data Center)
-├── models/                             # saved RF model(s) (.joblib) — optional, see note
+├── models/                             # saved RF model (.joblib)
 └── figures/                            # generated figures
 ```
 
-> **Large raster data are not stored in this repository.** Orthomosaics, DEMs, and derived feature rasters are archived at the Arctic Data Center (see **Data availability**). Only lightweight reference data and code live here.
+> **Large raster data are not stored in this repository.** Orthomosaics, DEMs, and derived feature rasters are archived at the Arctic Data Center (see **Data availability**). Only lightweight reference data and code are in this repo.
 
 ---
 
@@ -63,7 +63,7 @@ Key methodological elements:
 | Reference (validation) points | This repository | `data/validation/` |
 | Analysis code | This repository {{+ Zenodo archive DOI}} | {{Zenodo DOI}} |
 
-To reproduce the full pipeline, download the raster data from the Arctic Data Center link above and set the data directory path at the top of each notebook (`DATA_DIR`).
+<---! To reproduce the full pipeline, download the raster data from the Arctic Data Center link above and set the data directory path within each notebook (`DATA_DIR`). --->
 
 ---
 
