@@ -1,6 +1,6 @@
 # A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra
 
-This repository contains the code and data used to generate the results presented in the manuscript: **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**.
+This repository contains the code and data used to generate the results presented in the manuscript : **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**.
 
 <!--
 > **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**
@@ -14,7 +14,7 @@ This repository contains the classification and accuracy-assessment pipeline use
 -->
 ## Overview
 
-We trained a per-pixel Random Forest (RF) classifier is at our primary study site (Site 21A) on spectral, textural (GLCM on the first principal component), and topographic features, and applied the model to map three classes: biogenic iron mats (BIMs), metallic sheen, and background. To obtain an unbiased estimate of RF model generalization, we implemented a **spatial cross-validation framework** to avoid spatial autocorrelation leakage, and the transfer to independent study sites (21B, 19C, 19D) is assessed with **design-based, area-weighted accuracy estimators** following [Olofsson et al. (2014).](https://www.sciencedirect.com/science/article/pii/S0034425714000704?via=ihub)
+We trained a per-pixel Random Forest (RF) classifier at our primary study site (Site 21A) on spectral, textural (GLCM on the first principal component), and topographic features, and applied the model to map three classes: biogenic iron mats (BIMs), metallic sheen, and background. To obtain an unbiased estimate of RF model generalization, we implemented a **spatial cross-validation framework** to avoid spatial autocorrelation leakage, and the transfer to independent study sites (21B, 19C, 19D) is assessed with **area-weighted accuracy estimators** following [Olofsson et al. (2014).](https://www.sciencedirect.com/science/article/pii/S0034425714000704?via=ihub)
 
 **Key methodological elements:**
 - Spatial block cross-validation (K-Means clustering of 10 m blocks into spatially contiguous folds).
@@ -32,7 +32,7 @@ We trained a per-pixel Random Forest (RF) classifier is at our primary study sit
 ├── LICENSE
 ├── CITATION.cff
 ├── requirements.txt            # pip environment
-├── environment.yml             # conda environment (recommended for the geospatial stack)
+├── environment.yml             # conda environment
 ├── .gitignore
 ├── notebooks/
 │   ├── 01_spatial_cv_rf_site21A.ipynb          # feature stack, spatial CV, hyperparameter tuning, and final model prediction;
