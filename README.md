@@ -123,5 +123,5 @@ Fieldwork was conducted at/near Toolik Field Station, Alaska. {{Funding sources 
 
 ## Contact
 
-{{Corresponding author name}} — {{email}}
-{{Lead analyst / repository maintainer: GitHub @{{handle}}}}
+Alexander B. Michaud, The Ohio State University School of Earth Sciences. Email: michaud.58@osu.edu
+Lead analyst / repository maintainer: H Rainak Khan Real, Department of Geography, The Ohio State University. GitHub: @hrkreal
