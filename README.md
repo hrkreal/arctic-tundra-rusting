@@ -57,11 +57,11 @@ Original Orthomosaics and DEMs are archived at the Arctic Data Center (see **Dat
 
 | Dataset | Repository | Identifier |
 |---|---|---|
-| UAV multispectral orthomosaics & DEMs (Sites 21A, 21B, 19C, 19D) | Arctic Data Center | {{DOI — e.g., doi:10.18739/XXXXXXX}} |
-| Derived feature rasters (indices, GLCM, topographic) | Arctic Data Center | {{DOI or "available on request / same package"}} |
-| 16S rRNA gene sequences (microbial community) | {{NCBI SRA / BioProject}} | {{Accession — e.g., PRJNAXXXXXX}} |
+| UAV multispectral orthomosaics & DEMs (Sites 21A, 21B, 19C, 19D) | Arctic Data Center | Site 21A: [10.18739/A2X921M78](https://doi.org/10.18739/A2X921M78); Site 21B: [10.18739/A2SJ19T34](https://doi.org/10.18739/A2SJ19T34); Sites 19C & 19D: [10.18739/A25T3G26Q](https://doi.org/10.18739/A25T3G26Q) |
+| Derived feature rasters (indices, GLCM, topographic) | Arctic Data Center | {available on request } |
+| 16S rRNA gene sequences (microbial community) | {{NCBI SRA / BioProject}} | {NCBI Accession Number for sequence data deposit: PRJNA769663} |
 | Reference (validation) points | This repository | `data/validation/` |
-| Analysis code | This repository {{+ Zenodo archive DOI}} | {{Zenodo DOI}} |
+| Analysis code | This repository {{+ Zenodo archive DOI}} | {{Zenodo DOI to be added later}} |
 
 <!-- To reproduce the full pipeline, download the raster data from the Arctic Data Center link above and set the data directory path within each notebook (`DATA_DIR`). -->
 
