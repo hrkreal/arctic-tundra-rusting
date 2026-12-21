@@ -69,6 +69,28 @@ Original Orthomosaics and DEMs are archived at the Arctic Data Center (see **Dat
 
 ## Requirements
 
+The analysis was run with **Python 3.9** in a conda environment. The geospatial
+stack (`rasterio`, `geopandas`, `gdal`) installs most reliably from conda-forge,
+so conda is the recommended route:
+
+​```bash
+conda env create -f environment.yml
+conda activate arctic-iron-mats
+​```
+
+Two environment files are provided:
+- **`environment.yml`** — portable specification (exact package versions, no
+  platform-specific build strings) for recreating the analysis environment.
+- **`environment-lock.yml`** — the full build-pinned snapshot of the original
+  environment (Ohio Supercomputer Center, Linux x86-64), for exact reproduction
+  on a matching platform.
+
+A pip-only **`requirements.txt`** is also provided for the core analysis
+packages. The conda route is preferred, because several geospatial libraries
+(GDAL, rasterio, pyproj) are difficult to build correctly from pip alone.
+
+<!-- ## Requirements
+
 Python ≥ 3.10. The geospatial stack (`rasterio`, `geopandas`) installs most reliably via conda:
 
 ```bash
@@ -85,7 +107,7 @@ pip install -r requirements.txt
 
 Exact versions used for the published results are pinned in `requirements.txt`; see that file to reproduce the original environment.
 
----
+--- -->
 
 ## Usage
 
