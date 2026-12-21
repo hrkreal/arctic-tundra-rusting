@@ -119,7 +119,7 @@ Code is released under the MIT License (see `LICENSE`). Reference data in `data/
 
 ## Acknowledgements
 
-Fieldwork was conducted at/near Toolik Field Station, Alaska. {{Funding sources and grant numbers}}. Computation was performed on the Ohio Supercomputer Center ({{allocation}}). {{Any additional acknowledgements}}.
+Funding for this project was provided by US National Science Foundation Division of Environmental Biology (Award #1754358 to DE). ROM was supported by the National Science Foundation for the Bigelow Laboratory REU program (NSF Grant OCE 1460861)-REU Site: Bigelow Laboratory for Ocean Sciences-Undergraduate Research Experience in the Gulf of Maine and the World Ocean. We thank the Toolik Field Station staff for support and logistics of this project and the Toolik Field Station GIS team for drone flight support. WB Bowden, P Villard, and FW Sutor assisted with field season planning and sampling. We thank T. Chudley for fruitful discussions on accuracy assessment metrics, D. Djoffon for initial expert validation programming, and S. Hossain for guidance in utilizing the computational resources of the Ohio Supercomputer Center (OSC). All computing was done using the Pitzer cluster of the Ohio Supercomputer Center (Ohio Supercomputer Center, 1987; Ohio Supercomputer Center, 2018).
 
 ## Contact
 
