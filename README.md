@@ -113,7 +113,7 @@ See `CITATION.cff` for machine-readable citation metadata.
 
 ## License
 
-Code is released under the MIT License (see `LICENSE`). Reference data in `data/` are released under {{CC-BY-4.0 — confirm}}. Raster data are governed by the license of the Arctic Data Center archive.
+Code is released under the MIT License (see `LICENSE`).
 
 ---
 
