@@ -97,7 +97,7 @@ Exact versions used for the published results are pinned in `requirements.txt`; 
 
 ---
 
-## How to cite
+<!-- ## How to cite
 
 If you use this code or data, please cite the paper and the archived code release:
 
@@ -109,7 +109,7 @@ detection of iron-cycling bacteria in the Arctic tundra. Ecological Informatics,
 
 See `CITATION.cff` for machine-readable citation metadata.
 
----
+--- -->
 
 ## License
 
