@@ -1,6 +1,6 @@
 # A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra
 
-This repository contains the code and data used to generate the results presented in the manuscript : **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**.
+This repository contains the code and data used to generate the results presented in our manuscript, **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**.
 
 <!--
 > **A machine learning framework for landscape-scale detection of iron-cycling bacteria in the Arctic tundra**
